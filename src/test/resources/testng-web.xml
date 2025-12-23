@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="WebTests" verbose="1" parallel="false">
+    <test name="DemoqaWebTests">
+        <packages>
+            <package name="tests.web"/>
+        </packages>
+    </test>
+</suite>
+
+
